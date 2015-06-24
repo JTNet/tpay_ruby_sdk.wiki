@@ -23,9 +23,11 @@ config.x.tpay.pay_url = "http://webtx.tpay.co.kr"
 merchant_key: VXFVMIZGqUJx29I/k52vMM8XG4hizkNfiapAkHHFxq0RwFzPit55D3J3sAeFSrLuOnLNVCIsXXkcBfYK1wv8kQ==
 ```
 
-## 결제
-* 주문에 필요한 정보를 폼으로 받아서 넘겨줍니다.
-* 결제 금액과 주문의 위변조 확인을 위해 상점이 관리하는 주문ID (moid)를 넘기고, 결과값을 decryption하여 동일한 값인지 확인이 필요합니다.
+## 결제 : Checkout
+* checkout action을 결제창을 띄우기 위한 action입니다.
+* @moid는 상점내에서 사용하는 주문ID 입니다. 결제승인 후 위변조 체크를 위해 사용됩니다.
+* @amt는 요청된 결제 금액입니다.
+* view/tpay/checkout 의 form에 제품명이나, 고객정보등은 상점에 맞게 수정하여 넘겨서 사용하면 됩니다. 
 
-
-## 
+## 결제 : Result
+* 결제가 성공하면  
