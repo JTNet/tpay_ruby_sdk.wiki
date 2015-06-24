@@ -1,4 +1,4 @@
-#tPay Ruby SDK install guide
+#tPay Ruby SDK integration guide
 > Rails 환경에서 tPay 결제를 연동하기 위한 가이드 입니다.
 
 
