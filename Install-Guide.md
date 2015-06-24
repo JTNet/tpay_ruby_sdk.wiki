@@ -23,7 +23,7 @@ config.x.tpay.pay_url = "http://webtx.tpay.co.kr"
 merchant_key: VXFVMIZGqUJx29I/k52vMM8XG4hizkNfiapAkHHFxq0RwFzPit55D3J3sAeFSrLuOnLNVCIsXXkcBfYK1wv8kQ==
 ```
 
-## 결제 : Checkout
+## 결제 : checkout
 * checkout action을 결제창을 띄우기 위한 action입니다.
 * @moid는 상점내에서 사용하는 주문ID 입니다. 결제승인 후 위변조 체크를 위해 사용됩니다.
 * @amt는 요청된 결제 금액입니다.
@@ -60,7 +60,7 @@ merchant_key: VXFVMIZGqUJx29I/k52vMM8XG4hizkNfiapAkHHFxq0RwFzPit55D3J3sAeFSrLuOn
 
 
 
-## 결제 결과 처리 : Result
+## 결제 결과 처리 : result
 * 결제가 성공하면 tpay로부터 결제 결과를 전송해줍니다.
 * 결과 처리에 필요한 정보가 params을 통해 post로 넘어옵니다.
 * 그중 결제 요청 시간을 이용하여 decrptor를 생성하여, 암호화된 결제 금액(amt)과 결제 아이디(moid)를 풀어서 원래 값과 같은 값인지 비교를 통해 위변조를 검증할 수 있습니다.
@@ -112,3 +112,22 @@ merchant_key: VXFVMIZGqUJx29I/k52vMM8XG4hizkNfiapAkHHFxq0RwFzPit55D3J3sAeFSrLuOn
 |ediDate     |암호화된 시간	|필수|	|
 |cc_ip       |취소자IP	|필수|	|
 |returnUrl   |결제취소결과전송 URL|필수|    |	
+
+## 취소결과처리 : cancel_result
+* 취소요청의 결과를 받아볼 수 있습니다.
+* 암호화된 값을 decryption 하여 위변조 체크를 할 수 있습니다.
+* 취소 결과 처리에 전달되는 파라미터는 아래 테이블을 참조하세요
+
+|파라미터명     |설명       |비고   |
+|------------|----------|------|
+|payMethod   |지불수단    |      |	
+|moid	     |상점 주문번호	|복호화해서 올바른지 비교|
+|cancelAmt   |취소금액	|복호화해서 올바른지 비교|
+|cancelDate  |취소일자	|   |
+|cancelTime  |취소시간	|   |
+|cancelNum   |지불수단 별 취소 번호|   |	
+|resultCd    |취소 결과 코드|   |	
+|resultMsg   |취소 결과 메시지|   |	
+|ediDate     |암호화된 시간	|   |
+|returnUrl   |결제취소결과전송 URL|   |	
+
