@@ -29,6 +29,7 @@ merchant_key: VXFVMIZGqUJx29I/k52vMM8XG4hizkNfiapAkHHFxq0RwFzPit55D3J3sAeFSrLuOn
 * @amt는 요청된 결제 금액입니다.
 * view/tpay/checkout 의 form에 제품명이나, 고객정보등은 상점에 맞게 수정하여 넘겨서 사용하면 됩니다. 
 * 결제요청 파라미터는 아래 테이블을 참조하세요
+
 |   |   |   |   |   |
 |---|---|---|---|---|
 |   |   |   |   |   |
@@ -36,14 +37,11 @@ merchant_key: VXFVMIZGqUJx29I/k52vMM8XG4hizkNfiapAkHHFxq0RwFzPit55D3J3sAeFSrLuOn
 |   |   |   |   |   |
 
 
-| 파라미터명       | 파라미터      | 필수 | 비고  |
+| 파라미터명       | 파라미터      | 필수 | 비고    |
 | ------------- |-------------|-----|--------|
 | payMethod     | 결제수단      | 필수 |CARD – 신용카드결제
-BANK – 계좌이체
-VBANK – 가상계좌
-CELLPHONE – 핸드폰결제 |
-| col 2 is      | centered      |   $12 | |
-| zebra stripes | are neat      |    $1 | |
+| col 2 is      | centered    | 필수 |         |
+| zebra stripes | are neat    | 필수 |         |
 
 ## 결제 : Result
 * 결제가 성공하면 tpay로부터 결제 결과를 전송해줍니다.
