@@ -39,8 +39,8 @@ merchant_key: VXFVMIZGqUJx29I/k52vMM8XG4hizkNfiapAkHHFxq0RwFzPit55D3J3sAeFSrLuOn
 
 | 파라미터명       | 파라미터      | 필수 | 비고    |
 | ------------- |-------------|-----|--------|
-| payMethod     | 결제수단      | 필수 |CARD – 신용카드결제
-| col 2 is      | centered    | 필수 |         |
+| payMethod     | 결제수단      | 필수 |CARD – 신용카드결제<br/>BANK – 계좌이체 |
+| transType      | 에스크로여부    | 필수 |0: 일반 <br/> 1: 에스크로      |
 | zebra stripes | are neat    | 필수 |         |
 
 ## 결제 : Result
