@@ -11,10 +11,9 @@
 ## 설정
 * 상점ID, 상점 URL, tpay URL 설정 : config/application.rb에 아래 설정을 추가합니다.
 
-`
-    config.x.tpay.mid = "tpaytest0m"
-    config.x.tpay.local_url = "http://127.0.0.1:3000" #상점 URL로 변경
-    config.x.tpay.pay_url = "http://webtx.tpay.co.kr"
+`config.x.tpay.mid = "tpaytest0m"
+config.x.tpay.local_url = "http://127.0.0.1:3000" #상점 URL로 변경
+config.x.tpay.pay_url = "http://webtx.tpay.co.kr"
 `
 
 * 상점 key 설정 : secrets.yml에 아래예저처럼 발급받은 merchant_key를 설정합니다.
@@ -23,9 +22,6 @@
 ## 결제
 * 주문에 필요한 정보를 폼으로 받아서 넘겨줍니다.
 * 결제 금액과 주문의 위변조 확인을 위해 상점이 관리하는 주문ID (moid)를 넘기고, 결과값을 decryption하여 동일한 값인지 확인이 필요합니다.
-
-
-`int a =3 `
 
 
 ## 
