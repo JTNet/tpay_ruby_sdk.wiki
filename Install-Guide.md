@@ -30,8 +30,8 @@ merchant_key: VXFVMIZGqUJx29I/k52vMM8XG4hizkNfiapAkHHFxq0RwFzPit55D3J3sAeFSrLuOn
 * view/tpay/checkout 의 form에 제품명이나, 고객정보등은 상점에 맞게 수정하여 넘겨서 사용하면 됩니다. 
 * 결제요청 파라미터는 아래 테이블을 참조하세요
 
-| 파라미터명       | 파라미터      | 필수 | 비고    |
-| ----------- |------------------|----------|--------------|
+| 파라미터명| 파라미터      | 필수 | 비고    |
+|---|--|-|--|
 | payMethod     | 결제수단      | 필수 |CARD – 신용카드결제<br/>BANK – 계좌이체 |
 | transType      | 에스크로여부    | 필수 |0: 일반 <br/> 1: 에스크로      |
 |goodsName	|상품명	|필수| |	
