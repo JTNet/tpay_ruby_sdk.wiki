@@ -63,7 +63,7 @@ merchant_key: VXFVMIZGqUJx29I/k52vMM8XG4hizkNfiapAkHHFxq0RwFzPit55D3J3sAeFSrLuOn
 ## 결제 결과 처리 : result
 * 결제가 성공하면 tpay로부터 결제 결과를 전송해줍니다.
 * 결과 처리에 필요한 정보가 params을 통해 post로 넘어옵니다.
-* 그중 결제 요청 시간을 이용하여 decrptor를 생성하여, 암호화된 결제 금액(amt)과 결제 아이디(moid)를 풀어서 원래 값과 같은 값인지 비교를 통해 위변조를 검증할 수 있습니다.
+* 그중 결제 요청 시간을 이용하여 decryptor를 생성하여, 암호화된 결제 금액(amt)과 결제 아이디(moid)를 풀어서 원래 값과 같은 값인지 비교를 통해 위변조를 검증할 수 있습니다.
 * 값이 동일하면 tpay쪽에 성공결과를 보내주게 됩니다.
 * 결제 결과 파라미터는 테이블을 참조하세요
 
