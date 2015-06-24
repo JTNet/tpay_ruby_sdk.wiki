@@ -49,10 +49,6 @@ merchant_key: VXFVMIZGqUJx29I/k52vMM8XG4hizkNfiapAkHHFxq0RwFzPit55D3J3sAeFSrLuOn
 |mallIp	     |상점 IP	|필수|	    |
 |mallReserved|상점예비정보 |   |	    |
 |vbankExpDate|입금만료일  |   |가상계좌결제시 필수<br/>(입금만료일은 기본으로 결제일<br/> 기준 7일 이후로 설정 되어있으며<br/> 이 기간을 넘길 수 없습니다.<br/>변경 희망시 문의 해주시면 됩니다.)|
-
-|파라미터명     |설명       |필수| 비고   |
-|------------|----------|---|-------|
-
 |rcvrMsg	|수취인전달메세지|	|	|
 |ediDate	|암호화된 시간|	필수|	|
 |encryptData	|암호화된 거래 정보	|필수	|  |
@@ -61,6 +57,8 @@ merchant_key: VXFVMIZGqUJx29I/k52vMM8XG4hizkNfiapAkHHFxq0RwFzPit55D3J3sAeFSrLuOn
 |resultYn	|결제결과페이지표시|		|미입력 시 결과 페이지 미표시|
 |quotaFixed	|카드 할부개월 값 고정|	|	할부개월 상점에서 제한할 시 사용|
 |domain	        |현재 도메인 정보	|필수	|  |
+
+
 
 ## 결제 : Result
 * 결제가 성공하면 tpay로부터 결제 결과를 전송해줍니다.
