@@ -30,18 +30,32 @@ merchant_key: VXFVMIZGqUJx29I/k52vMM8XG4hizkNfiapAkHHFxq0RwFzPit55D3J3sAeFSrLuOn
 * view/tpay/checkout 의 form에 제품명이나, 고객정보등은 상점에 맞게 수정하여 넘겨서 사용하면 됩니다. 
 * 결제요청 파라미터는 아래 테이블을 참조하세요
 
-|   |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-
-
 | 파라미터명       | 파라미터      | 필수 | 비고    |
 | ------------- |-------------|-----|--------|
 | payMethod     | 결제수단      | 필수 |CARD – 신용카드결제<br/>BANK – 계좌이체 |
 | transType      | 에스크로여부    | 필수 |0: 일반 <br/> 1: 에스크로      |
-| zebra stripes | are neat    | 필수 |         |
+|goodsName	|상품명	|필수| |	
+|amt	        |금액	|필수|	|
+|moid	        |상점주문번호|	|	상점에서 지정한 주문 번호|
+|mid	        |상점아이디	|필수| 	|
+|mallUserId	|구매자아이디|	|	|
+|buyerName	|구매자명	|	| |
+|buyerTel	|구매자연락처|	| |	
+|buyerEmail	|구매자이메일|	| |	
+|parentEmail	|보호자이메일| 	|	|
+|buyerPostNo	|우편번호	|	| |
+|buyerAddr	|배송지주소|	|	|
+|mallIp	        |상점 IP	|필수|	|
+|mallReserved	|상점예비정보|	|	|
+|vbankExpDate	|입금만료일|	|	가상계좌결제시 필수 (입금만료일은 기본으로 결제일 기준 7일 이후로 설정 되어있으며 이 기간을 넘길 수 없습니다. 변경 희망시 문의 해주시면 됩니다.)|
+|rcvrMsg	|수취인전달메세지|	|	|
+|ediDate	|암호화된 시간|	필수|	|
+|encryptData	|암호화된 거래 정보	|필수	|  |
+|userIp	       |구매자 IP	|필수|	|
+|prdtExpDate	|제공기간	|	|제품의 유효기간 혹은 만료일|
+|resultYn	|결제결과페이지표시|		|미입력 시 결과 페이지 미표시|
+|quotaFixed	|카드 할부개월 값 고정|	|	할부개월 상점에서 제한할 시 사용|
+|domain	        |현재 도메인 정보	|필수	|  |
 
 ## 결제 : Result
 * 결제가 성공하면 tpay로부터 결제 결과를 전송해줍니다.
