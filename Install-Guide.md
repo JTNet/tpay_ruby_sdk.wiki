@@ -20,7 +20,7 @@ config.x.tpay.pay_url = "http://webtx.tpay.co.kr"
 * 상점 key 설정 : secrets.yml에 아래예저처럼 발급받은 merchant_key를 설정합니다.
 
 ```
-    merchant_key: VXFVMIZGqUJx29I/k52vMM8XG4hizkNfiapAkHHFxq0RwFzPit55D3J3sAeFSrLuOnLNVCIsXXkcBfYK1wv8kQ==
+merchant_key: VXFVMIZGqUJx29I/k52vMM8XG4hizkNfiapAkHHFxq0RwFzPit55D3J3sAeFSrLuOnLNVCIsXXkcBfYK1wv8kQ==
 ```
 
 ## 결제
