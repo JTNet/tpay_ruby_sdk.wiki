@@ -35,7 +35,7 @@ merchant_key: VXFVMIZGqUJx29I/k52vMM8XG4hizkNfiapAkHHFxq0RwFzPit55D3J3sAeFSrLuOn
 
 
 ## 결제 : checkout
-* checkout action을 결제창을 띄우기 위한 action입니다.
+* checkout action은 결제폼을 띄우기 위한 action입니다.
 * @moid는 상점내에서 사용하는 주문ID 입니다. 결제승인 후 위변조 체크를 위해 사용됩니다.
 * @amt는 요청된 결제 금액입니다.
 * view/tpay/checkout 의 form에 제품명이나, 고객정보등은 상점에 맞게 수정하여 넘겨서 사용하면 됩니다. 
