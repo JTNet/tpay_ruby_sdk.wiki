@@ -48,11 +48,11 @@ merchant_key: VXFVMIZGqUJx29I/k52vMM8XG4hizkNfiapAkHHFxq0RwFzPit55D3J3sAeFSrLuOn
 |buyerAddr   |배송지주소   |   |  	    |
 |mallIp	     |상점 IP	|필수|	    |
 |mallReserved|상점예비정보 |   |	    |
-
+|vbankExpDate|입금만료일  |   |가상계좌결제시 필수 (입금만료일은 기본으로 결제일 기준 7일 이후로 설정 되어있으며 이 기간을 넘길 수 없습니다. 변경 희망시 문의 해주시면 됩니다.)|
 
 |파라미터명     |설명       |필수| 비고   |
 |------------|----------|---|-------|
-|vbankExpDate	|입금만료일|	|	가상계좌결제시 필수 (입금만료일은 기본으로 결제일 기준 7일 이후로 설정 되어있으며 이 기간을 넘길 수 없습니다. 변경 희망시 문의 해주시면 됩니다.)|
+
 |rcvrMsg	|수취인전달메세지|	|	|
 |ediDate	|암호화된 시간|	필수|	|
 |encryptData	|암호화된 거래 정보	|필수	|  |
