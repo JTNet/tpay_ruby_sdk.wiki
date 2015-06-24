@@ -33,7 +33,7 @@ merchant_key: VXFVMIZGqUJx29I/k52vMM8XG4hizkNfiapAkHHFxq0RwFzPit55D3J3sAeFSrLuOn
 
 |파라미터명     |설명       |필수| 비고   |
 |------------|----------|---|-------|
-|payMethod   |결제수단    |필수|CARD – 신용카드결제<br/>BANK – 계좌이체 |
+|payMethod   |결제수단    |필수|CARD – 신용카드결제<br/>BANK – 계좌이체<br/>VBANK – 가상계좌<br/>CELLPHONE – 핸드폰결제<br/>* 공백(“”) 입력시 통합모드 |
 |transType   |에스크로여부 |필수|0: 일반 <br/> 1: 에스크로      |
 |goodsName   |상품명	|필수|       |	
 |amt	     |금액	|필수|       |
