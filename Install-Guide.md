@@ -23,6 +23,17 @@ config.x.tpay.pay_url = "http://webtx.tpay.co.kr"
 merchant_key: VXFVMIZGqUJx29I/k52vMM8XG4hizkNfiapAkHHFxq0RwFzPit55D3J3sAeFSrLuOnLNVCIsXXkcBfYK1wv8kQ==
 ```
 
+* routes 설정 : 아래 경로를 routes.rb에 추가합니다.
+
+```
+  get 'tpay/checkout'
+  post 'tpay/checkout'
+  get 'tpay/cancel'
+  post 'tpay/result'
+  post 'tpay/cancel_result'
+```
+
+
 ## 결제 : checkout
 * checkout action을 결제창을 띄우기 위한 action입니다.
 * @moid는 상점내에서 사용하는 주문ID 입니다. 결제승인 후 위변조 체크를 위해 사용됩니다.
