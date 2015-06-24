@@ -30,56 +30,6 @@ merchant_key: VXFVMIZGqUJx29I/k52vMM8XG4hizkNfiapAkHHFxq0RwFzPit55D3J3sAeFSrLuOn
 * view/tpay/checkout 의 form에 제품명이나, 고객정보등은 상점에 맞게 수정하여 넘겨서 사용하면 됩니다. 
 * 결제요청 파라미터는 아래 테이블을 참조하세요
 
-<table>
-<th>파라미터</th>
-<th>설명</th>
-<th>필수</th>
-<th>비고</th>
-<tr><td>payMethod</td><td>결제수단</td><td>필수</td><td></td>CARD – 신용카드결제<br/>BANK – 계좌이체</tr>
-<tr>| transType      | 에스크로여부    | 필수 |0: 일반 <br/> 1: 에스크로      |
-<tr>|goodsName	|상품명	|필수| |	
-<tr>|amt	        |금액	|필수|	|
-<tr>|moid	        |상점주문번호|	|	상점에서 지정한 주문 번호|
-<tr>|mid	        |상점아이디	|필수| 	|
-<tr>|mallUserId	|구매자아이디|	|	|
-<tr>|buyerName	|구매자명	|	| |
-<tr>|buyerTel	|구매자연락처|	| |	
-<tr>|buyerEmail	|구매자이메일|	| |	
-<tr>|parentEmail	|보호자이메일| 	|	|
-<tr>|buyerPostNo	|우편번호	|	| |
-<tr>|buyerAddr	|배송지주소|	|	|
-<tr>|mallIp	        |상점 IP	|필수|	|
-<tr>|mallReserved	|상점예비정보|	|	|
-<tr>|vbankExpDate	|입금만료일|	|	가상계좌결제시 필수 (입금만료일은 기본으로 결제일 기준 7일 이후로 설정 되어있으며 이 기간을 넘길 수 없습니다. 변경 희망시 문의 해주시면 됩니다.)|
-<tr>|rcvrMsg	|수취인전달메세지|	|	|
-<tr>|ediDate	|암호화된 시간|	필수|	|
-<tr>|encryptData	|암호화된 거래 정보	|필수	|  |
-<tr>|userIp	       |구매자 IP	|필수|	|
-<tr>|prdtExpDate	|제공기간	|	|제품의 유효기간 혹은 만료일|
-<tr>|resultYn	|결제결과페이지표시|		|미입력 시 결과 페이지 미표시|
-<tr>|quotaFixed	|카드 할부개월 값 고정|	|	할부개월 상점에서 제한할 시 사용|
-<tr>|domain	        |현재 도메인 정보	|필수	|  |
-
-
-<tr><td>payMethod</td><td>결제수단</td><td>필수</td><td></td>CARD – 신용카드결제<br/>BANK – 계좌이체</tr>
-<tr><td>payMethod</td><td>결제수단</td><td>필수</td><td></td>CARD – 신용카드결제<br/>BANK – 계좌이체</tr>
-<tr><td>payMethod</td><td>결제수단</td><td>필수</td><td></td>CARD – 신용카드결제<br/>BANK – 계좌이체</tr>
-<tr><td>payMethod</td><td>결제수단</td><td>필수</td><td></td>CARD – 신용카드결제<br/>BANK – 계좌이체</tr>
-<tr><td>payMethod</td><td>결제수단</td><td>필수</td><td></td>CARD – 신용카드결제<br/>BANK – 계좌이체</tr>
-<tr><td>payMethod</td><td>결제수단</td><td>필수</td><td></td>CARD – 신용카드결제<br/>BANK – 계좌이체</tr>
-<tr><td>payMethod</td><td>결제수단</td><td>필수</td><td></td>CARD – 신용카드결제<br/>BANK – 계좌이체</tr>
-<tr><td>payMethod</td><td>결제수단</td><td>필수</td><td></td>CARD – 신용카드결제<br/>BANK – 계좌이체</tr>
-<tr><td>payMethod</td><td>결제수단</td><td>필수</td><td></td>CARD – 신용카드결제<br/>BANK – 계좌이체</tr>
-<tr><td>payMethod</td><td>결제수단</td><td>필수</td><td></td>CARD – 신용카드결제<br/>BANK – 계좌이체</tr>
-<tr><td>payMethod</td><td>결제수단</td><td>필수</td><td></td>CARD – 신용카드결제<br/>BANK – 계좌이체</tr>
-<tr><td>payMethod</td><td>결제수단</td><td>필수</td><td></td>CARD – 신용카드결제<br/>BANK – 계좌이체</tr>
-<tr><td>payMethod</td><td>결제수단</td><td>필수</td><td></td>CARD – 신용카드결제<br/>BANK – 계좌이체</tr>
-<tr><td>payMethod</td><td>결제수단</td><td>필수</td><td></td>CARD – 신용카드결제<br/>BANK – 계좌이체</tr>
-<tr><td>payMethod</td><td>결제수단</td><td>필수</td><td></td>CARD – 신용카드결제<br/>BANK – 계좌이체</tr>
-<tr><td>payMethod</td><td>결제수단</td><td>필수</td><td></td>CARD – 신용카드결제<br/>BANK – 계좌이체</tr>
-<tr><td>payMethod</td><td>결제수단</td><td>필수</td><td></td>CARD – 신용카드결제<br/>BANK – 계좌이체</tr>
-
-</table>
 
 |파라미터명     |설명       |필수| 비고   |
 |------------|----------|---|-------|
@@ -90,17 +40,18 @@ merchant_key: VXFVMIZGqUJx29I/k52vMM8XG4hizkNfiapAkHHFxq0RwFzPit55D3J3sAeFSrLuOn
 |moid	     |상점주문번호 |   |상점에서 지정한 주문 번호|
 |mid	     |상점아이디	|필수|       |
 |mallUserId  |구매자아이디 |   |	    |
+|buyerName   |구매자명	|   |       |
+|buyerTel    |구매자연락처 |   |       |	
+|buyerEmail  |구매자이메일 |   |       |	
+|parentEmail |보호자이메일 |   |       |
+|buyerPostNo |우편번호	|   |       |
+|buyerAddr   |배송지주소   |   |  	    |
+|mallIp	     |상점 IP	|필수|	    |
+|mallReserved|상점예비정보 |   |	    |
+
 
 |파라미터명     |설명       |필수| 비고   |
 |------------|----------|---|-------|
-|buyerName   |구매자명	|	| |
-|buyerTel	|구매자연락처|	| |	
-|buyerEmail	|구매자이메일|	| |	
-|parentEmail	|보호자이메일| 	|	|
-|buyerPostNo	|우편번호	|	| |
-|buyerAddr	|배송지주소|	|	|
-|mallIp	        |상점 IP	|필수|	|
-|mallReserved	|상점예비정보|	|	|
 |vbankExpDate	|입금만료일|	|	가상계좌결제시 필수 (입금만료일은 기본으로 결제일 기준 7일 이후로 설정 되어있으며 이 기간을 넘길 수 없습니다. 변경 희망시 문의 해주시면 됩니다.)|
 |rcvrMsg	|수취인전달메세지|	|	|
 |ediDate	|암호화된 시간|	필수|	|
