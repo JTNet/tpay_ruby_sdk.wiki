@@ -10,9 +10,10 @@
 
 ## 설정
 * 상점ID, 상점 URL, tpay URL 설정 : config/application.rb에 아래 설정을 추가합니다.
+`
     config.x.tpay.mid = "tpaytest0m"
     config.x.tpay.local_url = "http://127.0.0.1:3000" #상점 URL로 변경
-    config.x.tpay.pay_url = "http://webtx.tpay.co.kr"
+    config.x.tpay.pay_url = "http://webtx.tpay.co.kr"`
 * 상점 key 설정 : secrets.yml에 아래예저처럼 발급받은 merchant_key를 설정합니다.
     merchant_key: VXFVMIZGqUJx29I/k52vMM8XG4hizkNfiapAkHHFxq0RwFzPit55D3J3sAeFSrLuOnLNVCIsXXkcBfYK1wv8kQ==
 
