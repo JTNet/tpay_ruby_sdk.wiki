@@ -94,3 +94,21 @@ merchant_key: VXFVMIZGqUJx29I/k52vMM8XG4hizkNfiapAkHHFxq0RwFzPit55D3J3sAeFSrLuOn
 |ediDate     |암호화된 시간  |	복호화에 사용|
 |cashReceiptType|현금영수증 종류|	|
 |receiptTypeNo|현금영수증 번호|	|
+
+## 취소요청 : cancel
+* 결제취소를 위해 사용하는 action 입니다.
+* 원하는 값으로 파라미터를 셋업하시고, 결제 요청과 동일하게 암호화된 값도 넘겨주면 됩니다.
+* 결제 취소를 위한 파라미터는 아래 테이블을 참조하세요
+
+|파라미터명     |설명       |필수| 비고   |
+|------------|----------|---|-------|
+|mid	     |상점아이디   |필수|	    |
+|tid	     |트랜잭션 아이디|필수|	    |
+|partialCancelCode|취소구분|필수|0:전체취소,<br/>1:부분취소|
+|cancelPw    |취소 패스워드	 |필수|	|
+|cancelAmt   |취소 금액	|필수|	|
+|cancelMsg   |취소 사유	|   |   |
+|encryptData |암호화 데이터	|필수|암호화 방식은 결제요청과 동일|
+|ediDate     |암호화된 시간	|필수|	|
+|cc_ip       |취소자IP	|필수|	|
+|returnUrl   |결제취소결과전송 URL|필수|    |	
